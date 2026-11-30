@@ -2,6 +2,7 @@
 
 This guide follows the main experiment entry point, `run_casual_transfer.py`. It shows how raw benchmark examples become scored pairs, how the experiment chooses and evaluates interventions, and where the reported metrics come from.
 
+
 ## Flow chart
 
 ```mermaid

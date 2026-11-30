@@ -6,6 +6,7 @@ errors on guard examples. It also fits risk gates, evaluates cross-task
 protocols, and produces paired outcome tables and plots for answer generation.
 """
 
+
 from __future__ import annotations
 
 import math

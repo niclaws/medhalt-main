@@ -5,6 +5,7 @@ continuous activation strengths, and wraps the causal engine so each example
 receives its own effective steering alpha while preserving candidate logits.
 """
 
+
 from __future__ import annotations
 
 from dataclasses import dataclass
