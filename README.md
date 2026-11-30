@@ -16,14 +16,15 @@ We first discover influential attention heads and MLPs using clean–corrupt con
 
 ## Models and tasks
 
-Experiments cover four decoder-only models with three independent data seeds (typically `0 1 2`):
+Experiments cover five decoder-only models with three independent data seeds (typically `0 1 2`):
 
 | Run identifier | Hugging Face model |
-|---|---|
-| `med42_8b` | `m42-health/Llama3-Med42-8B` |
+|----------------|---|
+| `med42_8b`     | `m42-health/Llama3-Med42-8B` |
 | `mediphi_3.8b` | `microsoft/MediPhi-Instruct` |
-| `mistral_7b` | `mistralai/Mistral-7B-Instruct-v0.3` |
-| `qwen3_8b` | `Qwen/Qwen3-8B` |
+| `mistral_7b`   | `mistralai/Mistral-7B-Instruct-v0.3` |
+| `qwen3_8b`     | `Qwen/Qwen3-8B` |
+| `medgemma_27b` | `google/medgemma-27b-it` |
 
 The four probes are derived from **Med-HALT** ([source dataset](https://huggingface.co/datasets/openlifescienceai/Med-HALT)):
 
